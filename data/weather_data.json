@@ -1,0 +1,45 @@
+{
+    "coord": {
+        "lon": -46.6361,
+        "lat": -23.5475
+    },
+    "weather": [
+        {
+            "id": 803,
+            "main": "Clouds",
+            "description": "broken clouds",
+            "icon": "04n"
+        }
+    ],
+    "base": "stations",
+    "main": {
+        "temp": 20.98,
+        "feels_like": 21.17,
+        "temp_min": 20.2,
+        "temp_max": 23.58,
+        "pressure": 1018,
+        "humidity": 78,
+        "sea_level": 1018,
+        "grnd_level": 928
+    },
+    "visibility": 10000,
+    "wind": {
+        "speed": 4.63,
+        "deg": 230
+    },
+    "clouds": {
+        "all": 75
+    },
+    "dt": 1777755106,
+    "sys": {
+        "type": 1,
+        "id": 8394,
+        "country": "BR",
+        "sunrise": 1777714034,
+        "sunset": 1777754380
+    },
+    "timezone": -10800,
+    "id": 3448439,
+    "name": "S\u00e3o Paulo",
+    "cod": 200
+}
